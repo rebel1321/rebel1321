@@ -1,108 +1,39 @@
-# Satyam Tripathi  
-**Full Stack Developer | MERN & Spring Boot | Open Source Contributor**  
+<div align="center">
 
-📍 India  
-📧 satyamtripathi1421@gmail.com  
-🔗 LinkedIn: https://linkedin.com/in/satyamtripathi1421  
-🌐 Portfolio: https://satyamtripathi.vercel.app  
+<img src="./cards/hero.svg" width="100%" alt="Satyam Tripathi — Full Stack Developer" />
 
----
+<a href="https://satyamtripathi.vercel.app"><img src="./cards/build.svg" width="32.5%" alt="5 projects" /></a>
+<a href="https://linkedin.com/in/satyamtripathi1421"><img src="./cards/work.svg" width="32.5%" alt="3 roles" /></a>
+<a href="https://github.com/rebel1321"><img src="./cards/learn.svg" width="32.5%" alt="3 languages" /></a>
 
-## Professional Summary  
-Results-driven Full Stack Developer with experience designing and building scalable web applications and backend systems using MERN and Java Spring Boot. Strong foundation in data structures, object-oriented programming, and RESTful API design. Experienced in collaborating with cross-functional teams, contributing to open-source projects, and delivering production-ready software solutions.
+<img src="./cards/skills.svg" width="100%" alt="Tech stack" />
 
----
+<img src="https://ghstats.dev/api/card?username=rebel1321&theme=tokyonight" width="100%" alt="GitHub stats" />
 
-## Technical Skills  
+</div>
 
-**Frontend:** HTML, CSS, JavaScript, React.js, Tailwind CSS, Redux Toolkit  
-**Backend:** Node.js, Express.js, Java, Spring Boot, GoLang  
-**Databases:** MongoDB, MySQL  
-**Authentication & Security:** JWT, OAuth, Spring Security  
-**Tools & Platforms:** Git, GitHub, Postman, VS Code, Vercel, Render  
+## Featured projects
 
----
+<div align="center">
 
-## Professional Experience  
+<a href="https://gncipl-global-connect.vercel.app/"><img src="./cards/project1.svg" width="49%" alt="Global Connect" /></a>
+<a href="https://jobportalfrontend-ivory.vercel.app"><img src="./cards/project2.svg" width="49%" alt="Job Portal" /></a>
+<a href="https://uber-sepia-five.vercel.app"><img src="./cards/project3.svg" width="49%" alt="Uber Clone" /></a>
+<a href="https://blog-site-self-two.vercel.app"><img src="./cards/project4.svg" width="49%" alt="Blog Platform" /></a>
+<a href="https://github.com/rebel1321/EcommerceAPI-SpringBoot"><img src="./cards/project5.svg" width="49%" alt="E-Commerce API" /></a>
 
-### MERN Stack Intern — GNCIPL (Remote)  
-**Aug 2025 – Oct 2025**  
-- Developed and deployed full-stack modules using React, Node.js, Express, and MongoDB.  
-- Led a six-member development team to deliver a real-time collaboration platform.  
-- Implemented Socket.IO for live communication, Node-Cron for task automation, and Cloudinary for secure media storage.  
-- Improved frontend performance and responsiveness using Tailwind CSS.  
+</div>
 
-### Backend Developer Intern — Luminaries  
-**Mar 2025 – May 2025**  
-- Designed backend services for student, teacher, and fee management systems.  
-- Implemented JWT-based authentication and role-based access control.  
-- Integrated automated email notifications using Nodemailer.  
-- Collaborated with frontend developers to ensure reliable and scalable API integration.  
+## Experience
 
-### Open Source Contributor — GirlScript Summer of Code (GSSoC '24)  
-**Oct 2024 – Nov 2024**  
-- Contributed to open-source projects through issue resolution and documentation improvements.  
-- Gained hands-on experience with GitHub workflows, Postman APIs, and collaborative development practices.  
+- **MERN Stack Intern, GNCIPL** (Aug–Oct 2025): led a six-member team building a real-time collaboration platform (Socket.IO, Node-Cron, Cloudinary).
+- **Backend Developer Intern, Luminaries** (Mar–May 2025): student/teacher/fee management APIs with JWT, RBAC and Nodemailer.
+- **Open Source, GSSoC '24** (Oct–Nov 2024): issue fixes and docs improvements.
 
----
+## Education
 
-## Projects  
+B.Tech in Information Technology, HNB Garhwal University (2022–2026), CGPA 7.3
 
-### Global Connect (Professional Networking Platform)  
-A full-stack professional networking and job platform combining social features with real-time communication and recruiter-candidate workflows. Supports post creation, connections, job applications, and live messaging with performance-optimized data loading.  
-**Tech:** React.js, Node.js, Express.js, MongoDB, Socket.IO, Tailwind CSS, JWT, Cloudinary  
-🔗 https://github.com/rebel1321/GNCIPL_GLOBAL_CONNECT.git  
-🌐 https://gncipl-global-connect.vercel.app/
-### Job Portal  
-A full-stack job hiring platform supporting employer and candidate workflows, including authentication and role-based access.  
-**Tech:** React, Node.js, Express, MongoDB, Tailwind CSS  
-🔗 https://github.com/rebel1321/JobPortalFullStack  
-🌐 https://jobportalfrontend-ivory.vercel.app  
+## Connect
 
-### Uber Clone (Live Ride Booking System)  
-Real-time ride booking application featuring live location tracking and socket-based communication.  
-**Tech:** React, MongoDB, Leaflet, Socket.IO, Ola Maps API  
-🔗 https://github.com/rebel1321/Uber  
-🌐 https://uber-sepia-five.vercel.app  
-
-### Blog Platform (Full Stack)  
-Authentication-enabled blogging platform with rich text editing and user management, built with a custom Go backend and MongoDB.
-**Tech:** React.js, Go, MongoDB, JWT, Tailwind CSS, Cloudinary, REST API 
-🔗 https://github.com/rebel1321/BlogSite  
-🌐 https://blog-site-self-two.vercel.app  
-
-### E-Commerce REST API  
-Secure backend system supporting cart, product, and order management.  
-**Tech:** Spring Boot, MySQL, JWT, Spring Security  
-🔗 https://github.com/rebel1321/EcommerceAPI-SpringBoot  
-
----
-
-## Education  
-
-**B.Tech in Information Technology** — HNB Garhwal University (2022–2026)  
-CGPA: 7.3  
-
-**Class XII** — R.B. Children’s Valley School (2022)  
-Percentage: 85.6%  
-
-**Class X** — R.B. Children’s Valley School (2020)  
-Percentage: 91.8%  
-
----
-
-## GitHub Activity  
-
-![GitHub Stats](https://ghstats.dev/api/card?username=rebel1321&theme=tokyonight) 
-
----
-
-## Interests  
-Backend Architecture, Distributed Systems, Open Source Collaboration, System Design, SaaS Platforms  
-
----
-
-## Contact  
-📧 Email: psrebel8@gmail.com  
-🔗 LinkedIn: https://linkedin.com/in/satyamtripathi1421  
-🌐 Portfolio: https://satyamtripathi.vercel.app  
+[Portfolio](https://satyamtripathi.vercel.app) · [LinkedIn](https://linkedin.com/in/satyamtripathi1421) · [Email](mailto:satyamtripathi1421@gmail.com)

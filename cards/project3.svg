@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 445 190" width="445" height="190"><style>
+text{font-family:Geist,'Segoe UI',Helvetica,Arial,sans-serif;fill:#14130f} .serif{font-family:'Instrument Serif',Georgia,'Times New Roman',serif}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes swing{0%{opacity:0;transform:translateY(40px) rotate(-4deg)}70%{opacity:1;transform:translateY(-6px) rotate(1deg)}100%{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes ring{from{r:4;opacity:.8}to{r:30;opacity:0}}
+.a{opacity:0;animation-fill-mode:forwards;animation-duration:.8s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+.rise{animation-name:rise} .fade{animation-name:fade} .swing{animation-name:swing;animation-duration:1s}
+.pulse{animation:pulse 1.6s infinite}
+@media (prefers-reduced-motion:reduce){.a{animation:none;opacity:1}.pulse{animation:none}*{transition:none}}
+</style><rect width="445" height="190" rx="18" fill="#f6f1e7"/><g class="a swing" style="animation-delay:2.6999999999999997s;transform-origin:center bottom"><rect x="4" y="4" width="437" height="182" rx="16" fill="#fffaf0" stroke="#14130f" stroke-width="1.5"/><rect x="24" y="26" width="8" height="8" rx="2" fill="#f2b705"/><text x="42" y="35" font-size="26" class="serif">Uber Clone</text><text x="24" y="66" font-size="13" fill="#6b675c">Real-time ride booking with live location tracking over</text><text x="24" y="85" font-size="13" fill="#6b675c">sockets.</text><g class="a rise" style="animation-delay:2.9999999999999996s"><rect x="24" y="108" width="57" height="26" rx="13" fill="none" stroke="#f2b705" stroke-opacity=".35"/><text x="35" y="125.5" font-size="12">React</text></g><g class="a rise" style="animation-delay:3.0499999999999994s"><rect x="89" y="108" width="71" height="26" rx="13" fill="none" stroke="#f2b705" stroke-opacity=".35"/><text x="100" y="125.5" font-size="12">Leaflet</text></g><g class="a rise" style="animation-delay:3.0999999999999996s"><rect x="168" y="108" width="85" height="26" rx="13" fill="none" stroke="#f2b705" stroke-opacity=".35"/><text x="179" y="125.5" font-size="12">Socket.IO</text></g><text x="24" y="170" font-size="12" font-weight="600" fill="#14130f">↗ uber-sepia-five.vercel.app</text></g></svg>
