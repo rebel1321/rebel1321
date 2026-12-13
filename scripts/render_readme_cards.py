@@ -96,7 +96,7 @@ svg("skills", 900, y + 14, body)
 
 # ---------- projects ----------
 projects = [
- ("Uber Clone", "Ride booking backend with live tracking, 2 roles and Ola Maps fare estimation.", ["Spring Boot", "JWT", "MongoDB", "WebSockets", "Docker"], "github.com/rebel1321/Uber", BLUE),
+ ("Uber Clone", "Ride booking backend with live tracking, 2 roles and Ola Maps fare estimation.", ["Spring Boot", "JWT", "MongoDB", "WebSockets"], "github.com/rebel1321/Uber", BLUE),
  ("E-Commerce API", "Spring Boot REST API: cart, checkout, orders, payments, filtering & pagination.", ["Java 17", "Spring Boot", "JPA", "MySQL", "JWT"], "github.com/rebel1321/EcommerceAPI-SpringBoot", RED),
  ("Global Connect API", "4 backend modules: jobs, profiles, networking and real-time messaging.", ["Node.js", "Express", "MongoDB", "Socket.IO"], "github.com/rebel1321/GNCIPL_GLOBAL_CONNECT", YEL),
  ("Lumina (Freelance)", "Coaching management backend: 6 modules, JWT + RBAC, MVC architecture.", ["Node.js", "Express", "MongoDB", "Multer"], "Client project · private", BLUE),
