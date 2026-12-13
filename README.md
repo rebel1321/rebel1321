@@ -1,38 +1,44 @@
 <div align="center">
 
-<img src="./cards/hero.svg" width="100%" alt="Satyam Tripathi — Full Stack Developer" />
+<img src="./cards/hero.svg" width="100%" alt="Satyam Tripathi — Backend Engineer" />
 
-<a href="https://satyamtripathi.vercel.app"><img src="./cards/build.svg" width="32.5%" alt="5 projects" /></a>
-<a href="https://linkedin.com/in/satyamtripathi1421"><img src="./cards/work.svg" width="32.5%" alt="3 roles" /></a>
-<a href="https://github.com/rebel1321"><img src="./cards/learn.svg" width="32.5%" alt="3 languages" /></a>
+<a href="https://github.com/rebel1321?tab=repositories"><img src="./cards/build.svg" width="32.5%" alt="4 backend platforms" /></a>
+<a href="https://linkedin.com/in/satyamtripathi1421"><img src="./cards/work.svg" width="32.5%" alt="2 roles" /></a>
+<a href="https://satyamtripathi.vercel.app"><img src="./cards/learn.svg" width="32.5%" alt="3 certifications" /></a>
 
-<img src="./cards/skills.svg" width="100%" alt="Tech stack" />
-
-<img src="https://ghstats.dev/api/card?username=rebel1321&theme=tokyonight" width="100%" alt="GitHub stats" />
+<img src="./cards/skills.svg" width="100%" alt="Backend stack" />
 
 </div>
 
-## Featured projects
+## Featured backend projects
 
 <div align="center">
 
-<a href="https://gncipl-global-connect.vercel.app/"><img src="./cards/project1.svg" width="49%" alt="Global Connect" /></a>
-<a href="https://jobportalfrontend-ivory.vercel.app"><img src="./cards/project2.svg" width="49%" alt="Job Portal" /></a>
-<a href="https://uber-sepia-five.vercel.app"><img src="./cards/project3.svg" width="49%" alt="Uber Clone" /></a>
-<a href="https://blog-site-self-two.vercel.app"><img src="./cards/project4.svg" width="49%" alt="Blog Platform" /></a>
-<a href="https://github.com/rebel1321/EcommerceAPI-SpringBoot"><img src="./cards/project5.svg" width="49%" alt="E-Commerce API" /></a>
+<a href="https://github.com/rebel1321/Uber"><img src="./cards/project1.svg" width="49%" alt="Uber Clone" /></a>
+<a href="https://github.com/rebel1321/EcommerceAPI-SpringBoot"><img src="./cards/project2.svg" width="49%" alt="E-Commerce API" /></a>
+<a href="https://github.com/rebel1321/GNCIPL_GLOBAL_CONNECT"><img src="./cards/project3.svg" width="49%" alt="Global Connect API" /></a>
+<a href="https://satyamtripathi.vercel.app"><img src="./cards/project4.svg" width="49%" alt="Lumina" /></a>
 
 </div>
 
 ## Experience
 
-- **MERN Stack Intern, GNCIPL** (Aug–Oct 2025): led a six-member team building a real-time collaboration platform (Socket.IO, Node-Cron, Cloudinary).
-- **Backend Developer Intern, Luminaries** (Mar–May 2025): student/teacher/fee management APIs with JWT, RBAC and Nodemailer.
-- **Open Source, GSSoC '24** (Oct–Nov 2024): issue fixes and docs improvements.
+- **Software Developer, Freelance** (Mar–May 2026): built the full backend of *Lumina*, a coaching management system (Node.js, Express, MongoDB, MVC) with REST APIs for 6 modules, JWT + RBAC for Admin/Teacher, Multer + Cloudinary uploads, all tested in Postman.
+- **Software Developer, GNCIPL** (Aug–Oct 2025): built secured REST APIs for *Global Connect* (4 modules), real-time messaging with Socket.IO, and faster queries via MongoDB indexing and pagination.
 
-## Education
+## Education & certifications
 
-B.Tech in Information Technology, HNB Garhwal University (2022–2026), CGPA 7.3
+B.Tech in Information Technology, Hemvati Nandan Bahuguna Garhwal University (2022–2026), CGPA 7.4/10
+DSA Basic (GFG) · SQL (Udemy) · Postman API Fundamentals Student Expert
+
+## GitHub activity
+
+<div align="center">
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Top languages" />
+
+</div>
 
 ## Connect
 
